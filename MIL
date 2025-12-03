@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Referencces</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        margin: 0;
+        padding: 20px;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    h1 {
+        color: #4A148C;
+        border-left: 6px solid #7E57C2;
+        padding-left: 10px;
+        margin-top: 40px;
+    }
+
+    p {
+        margin: 5px 0;
+    }
+
+    /* LINK STYLING RESET */
+    a {
+        display: inline-block;
+        margin: 4px 0;
+        padding: 6px 10px;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+        background-color: #ede7f6;
+        color: #4A148C;
+        transition: 0.25s;
+    }
+
+    a:hover {
+        background-color: #d1c4e9;
+        color: #311B92;
+        transform: translateX(4px);
+    }
+
+    a:active {
+        background-color: #b39ddb;
+        color: white;
+    }
+
+    hr {
+        border: none;
+        border-bottom: 2px solid #ce93d8;
+        margin: 25px 0;
+    }
+
+</style>
+</head>
+
+<body>
+
+<h1>Pre-historic Communication</h1>
+<a href="https://en.wikipedia.org/wiki/Oral_tradition">Oral Tradition</a><br>
+<a href="https://en.wikipedia.org/wiki/Cave_art">Cave Art</a><br>
+<a href="https://en.wikipedia.org/wiki/Proto-writing">Proto-Writing Systems</a>
+
+<hr>
+
+<h1>The Writing Era</h1>
+<p>Early Writing Systems</p>
+<a href="https://en.wikipedia.org/wiki/History_of_writing">History of Writing</a><br>
+<a href="https://www.britannica.com/topic/cuneiform">Cuneiform</a><br>
+<a href="https://www.britannica.com/topic/hieroglyphic-writing">Hieroglyphic Writing</a><br>
+<a href="https://en.wikipedia.org/wiki/Oracle_bone_script">Oracle Bone Script</a><br><br>
+
+<a href="https://en.wikipedia.org/wiki/Phoenician_alphabet">Phoenician Alphabet</a><br>
+<a href="https://en.wikipedia.org/wiki/Manuscript">Manuscript Culture</a>
+
+<hr>
+
+<h1>The Printing Revolution</h1>
+<p>Printing Press</p>
+<a href="https://en.wikipedia.org/wiki/Printing_press">Gutenberg Printing Press</a><br>
+
+<p>History of Printing & Print Culture</p>
+<a href="https://en.wikipedia.org/wiki/History_of_printing">History of Printing</a><br>
+<a href="https://www.britannica.com/topic/printing-publishing">Printing & Publishing</a><br>
+
+<p>Rise of Newspapers</p>
+<a href="https://en.wikipedia.org/wiki/History_of_newspapers">Click Here</a>
+
+<hr>
+
+<h1>Industrial Communication Era</h1>
+<a href="https://en.wikipedia.org/wiki/Electrical_telegraph">Electric Telegraph</a><br>
+<a href="https://en.wikipedia.org/wiki/History_of_photography">Photography</a><br>
+<a href="https://en.wikipedia.org/wiki/Telephone">Telephone</a>
+
+<hr>
+
+<h1>The Broadcasting Era</h1>
+<a href="https://en.wikipedia.org/wiki/History_of_radio">Radio Broadcasting</a><br>
+<a href="https://en.wikipedia.org/wiki/History_of_film">Cinema / Motion Pictures</a><br>
+<a href="https://en.wikipedia.org/wiki/History_of_television">Television</a>
+
+<hr>
+
+<h1>The Digital Revolution</h1>
+<a href="https://en.wikipedia.org/wiki/History_of_computing_hardware">History of Computers</a><br>
+
+<p>History of the Internet</p>
+<a href="https://en.wikipedia.org/wiki/History_of_the_Internet">History</a><br>
+<a href="https://www.internetsociety.org/internet/history-internet/">History of the Internet 2</a><br>
+
+<a href="https://en.wikipedia.org/wiki/Web_1.0">Web 1.0</a>
+
+<hr>
+
+<h1>The Social & Interactive Web Era</h1>
+<a href="https://en.wikipedia.org/wiki/Web_2.0">Web 2.0</a><br>
+
+<p>Social Media Evolution</p>
+<a href="https://en.wikipedia.org/wiki/Social_media">Link 1</a><br>
+<a href="https://www.pewresearch.org/internet/2019/10/28/the-evolution-of-social-media/">Link 2</a><br><br>
+
+<a href="https://en.wikipedia.org/wiki/Smartphone#History">Smartphone History</a>
+
+<hr>
+
+<h1>The AI / Algorithmic Era</h1>
+<p>AI in Media</p>
+<a href="https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games">Link 1</a><br>
+<a href="https://en.wikipedia.org/wiki/AI-generated_content">Link 2</a>
+
+<p>Deepfakes / Synthetic Media</p>
+<a href="https://en.wikipedia.org/wiki/Deepfake">Link 1</a><br>
+<a href="https://en.wikipedia.org/wiki/Synthetic_media">Link 2</a>
+
+<p>Algorithms</p>
+<a href="https://en.wikipedia.org/wiki/Recommender_system">Link 1</a>
+
+<p>AR / VR</p>
+<a href="https://en.wikipedia.org/wiki/Virtual_reality">Link 1</a><br>
+<a href="https://en.wikipedia.org/wiki/Augmented_reality">Link 2</a>
+
+</body>
+</html>
